@@ -1,10 +1,10 @@
-Creating compliant induction gamma las files
+# Creating compliant induction gamma las files
 
-Purpose
+## Purpose
 
 The purpose of this document is to describe the python based work flow for checking and correcting borehole geophysics metadata with the header of .las files. This workflow is only relevant to Geoscience Australia as it requires access to the rock properties database for extracting borehole metadata.
 
-Workflow
+## Workflow
 
 The basic workflow can be basically summaries by the following points. Each of these steps has an associated python script (name in brackets) and is explained more clearly below.
 
@@ -19,19 +19,19 @@ The basic workflow can be basically summaries by the following points. Each of t
 
 •	Using the ‘corrected’ metadata spreadsheet, rewrite the las files with updated headers (write_lasfiles.py)
 
-# Requirements
+## Requirements
 
 To run this process successfully the user need to with a spreadsheet with the following fields.
 
-induction_path		:	mapped path to raw induction las file
-gamma_path			:	mapped path to raw gamma las file
-WEL				:	borehole name
-UWI				:	unique well identifier, eno in the oracle boreholes database
-DEPTH_REFERENCE_ID	:	depth reference id from borehole database
-Reference Point		:	text description of depth reference
-induction_instrument	:	the instrument used for the induction data acquisition
-gamma_instrument		:	the instrument used for the gamma data acquisition
-FLD				:	the project field area
+**induction_path	**	        :	mapped path to raw induction las file
+**gamma_path	**		:	mapped path to raw gamma las file
+**WELL		**		:	borehole name
+**UWI	**			:	unique well identifier, eno in the oracle boreholes database
+**DEPTH_REFERENCE_ID**	        :	depth reference id from borehole database
+**Reference Point		**        :	text description of depth reference
+**induction_instrument	**        :	the instrument used for the induction data acquisition
+**gamma_instrument	**	:	the instrument used for the gamma data acquisition
+**FLD	**			:	the project field area
 
 The settings are in the lasfile_parsing_setting.yaml file. This file contains information about the essential metadata fields.
 
