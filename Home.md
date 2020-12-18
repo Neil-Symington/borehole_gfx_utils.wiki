@@ -23,15 +23,24 @@ The basic workflow can be basically summaries by the following points. Each of t
 
 To run this process successfully the user need to with a spreadsheet with the following fields.
 
-**induction_path	**	        :	mapped path to raw induction las file
-**gamma_path	**		:	mapped path to raw gamma las file
-**WELL		**		:	borehole name
-**UWI	**			:	unique well identifier, eno in the oracle boreholes database
+**induction_path**	        :	mapped path to raw induction las file
+
+**gamma_path**		        :	mapped path to raw gamma las file
+
+**WELL**		        :	borehole name
+
+**UWI**			        :	unique well identifier, eno in the oracle boreholes database
+
 **DEPTH_REFERENCE_ID**	        :	depth reference id from borehole database
-**Reference Point		**        :	text description of depth reference
-**induction_instrument	**        :	the instrument used for the induction data acquisition
-**gamma_instrument	**	:	the instrument used for the gamma data acquisition
-**FLD	**			:	the project field area
+
+**Reference Point**             :	text description of depth reference
+
+**induction_instrument**        :	the instrument used for the induction data acquisition
+
+**gamma_instrument**	        :	the instrument used for the gamma data acquisition
+
+**FLD**   			:	the project field area
+
 
 The settings are in the lasfile_parsing_setting.yaml file. This file contains information about the essential metadata fields.
 
